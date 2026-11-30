@@ -1,0 +1,75 @@
+{
+  "books": [
+    {
+      "isbn": "9780132350884",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "copies": 3,
+      "available": 3
+    },
+    {
+      "isbn": "9780596517748",
+      "title": "JavaScript: The Good Parts",
+      "author": "Douglas Crockford",
+      "copies": 2,
+      "available": 2
+    },
+    {
+      "isbn": "9781491957660",
+      "title": "Fluent Python",
+      "author": "Luciano Ramalho",
+      "copies": 2,
+      "available": 2
+    },
+    {
+      "isbn": "9780135957059",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt",
+      "copies": 3,
+      "available": 3
+    },
+    {
+      "isbn": "9781449355739",
+      "title": "Python for Data Analysis",
+      "author": "Wes McKinney",
+      "copies": 4,
+      "available": 4
+    },
+    {
+      "isbn": "9780262033848",
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen",
+      "copies": 2,
+      "available": 2
+    },
+    {
+      "isbn": "9780134685991",
+      "title": "Effective Java",
+      "author": "Joshua Bloch",
+      "copies": 1,
+      "available": 1
+    },
+    {
+      "isbn": "9781593279288",
+      "title": "Python Crash Course",
+      "author": "Eric Matthes",
+      "copies": 5,
+      "available": 5
+    },
+    {
+      "isbn": "9780321125217",
+      "title": "Domain-Driven Design",
+      "author": "Eric Evans",
+      "copies": 1,
+      "available": 1
+    },
+    {
+      "isbn": "9788177585698",
+      "title": "Wings of Fire",
+      "author": "A. P. J. Abdul Kalam",
+      "copies": 3,
+      "available": 3
+    }
+  ],
+  "loans": {}
+}
